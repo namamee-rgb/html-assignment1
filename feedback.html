@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+
+    <h1>Feedback Form</h1>
+
+    <form>
+
+        <h2>Basic Information</h2>
+
+        <label for="name">Full Name:</label>
+        <input
+            type="text"
+            id="name"
+            name="fullname"
+            placeholder="Enter your full name"
+            minlength="3"
+            maxlength="30"
+            required
+        >
+
+        <br><br>
+
+        <label for="email">Email Address:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email address"
+            required
+        >
+
+        <br><br>
+
+        <h2>Rating Section</h2>
+
+        <p>How satisfied are you?</p>
+
+        <input type="radio" id="very" name="rating"
+        value="Very Satisfied" required>
+        <label for="very">Very Satisfied</label>
+
+        <br>
+
+        <input type="radio" id="satisfied" name="rating"
+        value="Satisfied">
+        <label for="satisfied">Satisfied</label>
+
+        <br>
+
+        <input type="radio" id="neutral" name="rating"
+        value="Neutral">
+        <label for="neutral">Neutral</label>
+
+        <br>
+
+        <input type="radio" id="unsatisfied" name="rating"
+        value="Unsatisfied">
+        <label for="unsatisfied">Unsatisfied</label>
+
+        <br><br>
+
+        <h2>Interests Section</h2>
+
+        <input type="checkbox" id="web" name="interests"
+        value="Web Development">
+        <label for="web">Web Development</label>
+
+        <br>
+
+        <input type="checkbox" id="mobile" name="interests"
+        value="Mobile Development">
+        <label for="mobile">Mobile Development</label>
+
+        <br>
+
+        <input type="checkbox" id="ai" name="interests"
+        value="AI and Machine Learning">
+        <label for="ai">AI & Machine Learning</label>
+
+        <br><br>
+
+        <h2>Country Selection</h2>
+
+        <label for="country">Select Your Country:</label>
+
+        <select id="country" name="country" required>
+
+            <option value="">Choose your country</option>
+            <option value="Nepal">Nepal</option>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+            <option value="Australia">Australia</option>
+
+        </select>
+
+        <br><br>
+
+        <h2>Feedback Message</h2>
+
+        <label for="message">Write your feedback here:</label>
+
+        <br><br>
+
+        <textarea
+            id="message"
+            name="feedback"
+            rows="5"
+            cols="40"
+            placeholder="Write your feedback here"
+            minlength="10"
+            maxlength="500"
+            required
+        ></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <br>
+
+    <a href="index.html">Home</a>
+
+</body>
+</html>
